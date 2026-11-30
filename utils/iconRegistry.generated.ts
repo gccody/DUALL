@@ -957,6 +957,7 @@ export const ICONS: Record<string, IconEntry> = {
   "rev.com": { name: "Rev", source: require("../assets/custom-icons/rev.com.avif") },
   "revenuecat.com": { name: "RevenueCat", source: require("../assets/custom-icons/revenuecat.com.avif") },
   "rewind.com": { name: "Rewind", source: require("../assets/custom-icons/rewind.com.avif") },
+  "ridibooks.com": { name: "RIDI", source: require("../assets/custom-icons/ridibooks.com.avif") },
   "rightcapital.com": { name: "RightCapital", source: require("../assets/custom-icons/rightcapital.com.avif") },
   "ring.com": { name: "Ring", source: require("../assets/custom-icons/ring.com.avif") },
   "ripe.net": { name: "Ripe NCC", source: require("../assets/custom-icons/ripe.net.avif") },
